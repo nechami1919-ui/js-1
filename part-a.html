@@ -16,16 +16,37 @@
     // ניסיון לשנות const נותן: TypeError: Assignment to constant variable.
 
     // א2
-    console.log(typeof 42);        // ניחוש: 
-    console.log(typeof 3.14);      // ניחוש: 
-    console.log(typeof "שלום");    // ניחוש: 
-    console.log(typeof true);      // ניחוש: 
-    console.log(typeof undefined); // ניחוש: 
-    console.log(typeof null);      // ניחוש: 
-    console.log("5" + 3);          // ניחוש: 
-    console.log("5" - 3);          // ניחוש: 
-    console.log("5" * "2");        // ניחוש: 
-    console.log(7 / 2);            // ניחוש: 
+    // console.log(typeof 42);        // ניחוש: 
+    // console.log(typeof 3.14);      // ניחוש: 
+    // console.log(typeof "שלום");    // ניחוש: 
+    // console.log(typeof true);      // ניחוש: 
+    // console.log(typeof undefined); // ניחוש: 
+    // console.log(typeof null);      // ניחוש: 
+    // console.log("5" + 3);          // ניחוש: 
+    // console.log("5" - 3);          // ניחוש: 
+    // console.log("5" * "2");        // ניחוש: 
+    // console.log(7 / 2);            // ניחוש: 
+
+    // א3
+    console.log(5 == "5");            // ניחוש: 
+    console.log(5 === "5");           // ניחוש: 
+    console.log(0 == false);          // ניחוש: 
+    console.log(0 === false);         // ניחוש: 
+    console.log(null == undefined);   // ניחוש: 
+    console.log(null === undefined);  // ניחוש: 
+    console.log(NaN === NaN);         // ניחוש: 
+    console.log("a" === "a");         // ניחוש: 
+
+    console.log(Boolean(0));          // false
+    console.log(Boolean(""));         // false
+    console.log(Boolean("0"));        // true
+    console.log(Boolean([]));         // true
+    console.log(Boolean(null));       // false
+    console.log(Boolean(undefined));  // false
+    console.log(Boolean("false"));    // true
+    console.log(Boolean(-1));         // true
+
+    // עדיף להשתמש ב-=== כמעט תמיד, כי הוא משווה גם ערך וגם טיפוס בלי המרה אוטומטית.
   </script>
 </head>
 <body>

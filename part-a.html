@@ -16,26 +16,26 @@
     // ניסיון לשנות const נותן: TypeError: Assignment to constant variable.
 
     // א2
-    // console.log(typeof 42);        // ניחוש: 
-    // console.log(typeof 3.14);      // ניחוש: 
-    // console.log(typeof "שלום");    // ניחוש: 
-    // console.log(typeof true);      // ניחוש: 
-    // console.log(typeof undefined); // ניחוש: 
-    // console.log(typeof null);      // ניחוש: 
-    // console.log("5" + 3);          // ניחוש: 
-    // console.log("5" - 3);          // ניחוש: 
-    // console.log("5" * "2");        // ניחוש: 
-    // console.log(7 / 2);            // ניחוש: 
+    // console.log(typeof 42);        // ניחוש: "number"
+    // console.log(typeof 3.14);      // ניחוש: "number"
+    // console.log(typeof "שלום");    // ניחוש: "string"
+    // console.log(typeof true);      // ניחוש: "boolean"
+    // console.log(typeof undefined); // ניחוש: "undefined"
+    // console.log(typeof null);      // ניחוש: "object"
+    // console.log("5" + 3);          // ניחוש: "53"
+    // console.log("5" - 3);          // ניחוש: 2
+    // console.log("5" * "2");        // ניחוש: 10
+    // console.log(7 / 2);            // ניחוש: 3.5
 
     // א3
-    console.log(5 == "5");            // ניחוש: 
-    console.log(5 === "5");           // ניחוש: 
-    console.log(0 == false);          // ניחוש: 
-    console.log(0 === false);         // ניחוש: 
-    console.log(null == undefined);   // ניחוש: 
-    console.log(null === undefined);  // ניחוש: 
-    console.log(NaN === NaN);         // ניחוש: 
-    console.log("a" === "a");         // ניחוש: 
+    console.log(5 == "5");            // ניחוש: true
+    console.log(5 === "5");           // ניחוש: false
+    console.log(0 == false);          // ניחוש: true
+    console.log(0 === false);         // ניחוש: false
+    console.log(null == undefined);   // ניחוש: true
+    console.log(null === undefined);  // ניחוש: false
+    console.log(NaN === NaN);         // ניחוש: false
+    console.log("a" === "a");         // ניחוש: true
 
     console.log(Boolean(0));          // false
     console.log(Boolean(""));         // false
